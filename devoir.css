@@ -1,0 +1,106 @@
+body{
+    padding: 0%;
+    margin: 0px;
+    background-color: white;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 15px;
+}
+.hello{
+    text-transform: lowercase;
+    initial-letter: initial;
+    color: red;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    box-sizing: border-box;
+    background-color: rgb(252, 244, 244);
+    padding: 4%;
+}
+nav ul{
+    display: flex;
+    list-style-type: none ;
+    gap: 30px;
+}
+li a{
+    text-transform: uppercase;
+    text-decoration: none;
+    font-weight: bold;
+    color: black;
+}
+li a:hover{
+    color: red;
+    letter-spacing: 0.1em;
+}
+h1{
+    text-align: center;
+}
+.texte{
+    margin-right: 78%;
+}
+.num1{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.accueil{
+    display: flex;
+}
+.photos{
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+}
+.num3{
+    display: flex;
+}
+.footer-right{
+    display: flex;
+    width: 20px;
+    height: 20px;
+    margin-left: 70%;
+    gap: 20px;
+    margin-top: 20px;
+}
+.btn{
+    color: white;
+    background-color: red;
+    padding: 5px;
+    border-radius: 1px;
+    border-color: red;
+}
+.bout{
+    color: red;
+    background-color: white;
+    padding: 5px;
+    border-radius: 1px;
+    border-color: red;
+}
+a{
+    color: red;
+    text-decoration: none;
+    font-weight: bold;
+}
+.num4{
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+}
+.heading{
+    margin-right: 400%;
+    
+}
+.profil{
+    margin-left: 50%;
+}
+.num2{
+    display: flex;
+    margin-top: 25px;
+    gap: 7%;
+}
+
+
+
+
+
+
